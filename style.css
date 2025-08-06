@@ -1,0 +1,25 @@
+body{
+    background-color: cadetblue;
+    text-align: center;
+}
+
+span{
+    background-color: brown;
+    color: white;
+}
+
+.r{
+    background-color: black;
+    padding: 10px 0px 50px 0px;
+    border: 5px solid red;
+}
+.p{
+    background-color: aqua;
+    font-size: larger;
+    padding-left: 50px; 
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-right: 50px;
+    margin-left: 50px;
+    text-align: start;
+}
